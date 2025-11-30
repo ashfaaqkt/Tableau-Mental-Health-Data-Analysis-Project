@@ -1,0 +1,1796 @@
+<?xml version='1.0' encoding='utf-8' ?>
+
+<!-- build 20251.25.0520.1026                               -->
+<workbook original-version='18.1' source-build='2025.1.2 (20251.25.0520.1026)' source-platform='mac' version='18.1' xmlns:user='http://www.tableausoftware.com/xml/user'>
+  <document-format-change-manifest>
+    <AnimationOnByDefault />
+    <IntuitiveSorting />
+    <IntuitiveSorting_SP2 />
+    <MarkAnimation />
+    <ObjectModelEncapsulateLegacy />
+    <ObjectModelExtractV2 />
+    <ObjectModelTableType />
+    <SchemaViewerObjectModel />
+    <SheetIdentifierTracking />
+    <_.fcp.VConnDownstreamExtractsWithWarnings.true...VConnDownstreamExtractsWithWarnings />
+    <WindowsPersistSimpleIdentifiers />
+  </document-format-change-manifest>
+  <preferences>
+    <preference name='ui.encoding.shelf.height' value='24' />
+    <preference name='ui.shelf.height' value='26' />
+  </preferences>
+  <datasources>
+    <datasource caption='Student Mental Health (Tableau Assignment on Mental Health Data Analysis)' inline='true' name='federated.1vx2d4b1dcu08e1e0jt8k15k5yte' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='Tableau Assignment on Mental Health Data Analysis' name='excel-direct.12po2l201vfmfi13fe1gv0xz8e9i'>
+            <connection class='excel-direct' cleaning='no' compat='no' dataRefreshTime='' filename='/Users/ashfaaqkt/Downloads/Tableau Assignment on Mental Health Data Analysis.xlsx' interpretationMode='0' password='' server='' validate='no' />
+          </named-connection>
+        </named-connections>
+        <relation connection='excel-direct.12po2l201vfmfi13fe1gv0xz8e9i' name='Student Mental Health' table='[&apos;Student Mental Health$&apos;]' type='table'>
+          <columns gridOrigin='A1:W1978:no:A1:W1978:0' header='yes' outcome='6'>
+            <column datatype='string' name='Age' ordinal='0' />
+            <column datatype='string' name='Gender' ordinal='1' />
+            <column datatype='string' name='University' ordinal='2' />
+            <column datatype='string' name='Department' ordinal='3' />
+            <column datatype='string' name='Year' ordinal='4' />
+            <column datatype='string' name='CGPA' ordinal='5' />
+            <column datatype='string' name='scholarship' ordinal='6' />
+            <column datatype='integer' name='anxious_count_per_sem' ordinal='7' />
+            <column datatype='integer' name='worried_count_per_sem' ordinal='8' />
+            <column datatype='integer' name='acad_pressure_count_per_sem' ordinal='9' />
+            <column datatype='integer' name='irritated_count_per_sem' ordinal='10' />
+            <column datatype='integer' name='restless_count_per_sem' ordinal='11' />
+            <column datatype='integer' name='afraid_count_per_sem' ordinal='12' />
+            <column datatype='integer' name='AnxietyValue' ordinal='13' />
+            <column datatype='string' name='AnxietyLabel' ordinal='14' />
+            <column datatype='integer' name='upset_count_per_sem' ordinal='15' />
+            <column datatype='integer' name='Stress Value' ordinal='16' />
+            <column datatype='string' name='Stress Label' ordinal='17' />
+            <column datatype='integer' name='sleepless_count_per_sem' ordinal='18' />
+            <column datatype='integer' name='tired_count_per_sem' ordinal='19' />
+            <column datatype='integer' name='poorApetite_count_per_sem' ordinal='20' />
+            <column datatype='integer' name='Depression Value' ordinal='21' />
+            <column datatype='string' name='Depression Label' ordinal='22' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[Student Mental Health]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='integer' name='context'>0</attribute>
+              <attribute datatype='string' name='gridOrigin'>&quot;A1:W1978:no:A1:W1978:0&quot;</attribute>
+              <attribute datatype='boolean' name='header'>true</attribute>
+              <attribute datatype='integer' name='outcome'>6</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Age</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Age]</local-name>
+            <parent-name>[Student Mental Health]</parent-name>
+            <remote-alias>Age</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RIN_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[Student Mental Health_F00BA26720594598BE0D26EEAAB428E2]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Gender</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Gender]</local-name>
+            <parent-name>[Student Mental Health]</parent-name>
+            <remote-alias>Gender</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RIN_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[Student Mental Health_F00BA26720594598BE0D26EEAAB428E2]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>University</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[University]</local-name>
+            <parent-name>[Student Mental Health]</parent-name>
+            <remote-alias>University</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RIN_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[Student Mental Health_F00BA26720594598BE0D26EEAAB428E2]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Department</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Department]</local-name>
+            <parent-name>[Student Mental Health]</parent-name>
+            <remote-alias>Department</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RIN_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[Student Mental Health_F00BA26720594598BE0D26EEAAB428E2]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Year</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Year]</local-name>
+            <parent-name>[Student Mental Health]</parent-name>
+            <remote-alias>Year</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RIN_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[Student Mental Health_F00BA26720594598BE0D26EEAAB428E2]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>CGPA</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[CGPA]</local-name>
+            <parent-name>[Student Mental Health]</parent-name>
+            <remote-alias>CGPA</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RIN_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[Student Mental Health_F00BA26720594598BE0D26EEAAB428E2]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>scholarship</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[scholarship]</local-name>
+            <parent-name>[Student Mental Health]</parent-name>
+            <remote-alias>scholarship</remote-alias>
+            <ordinal>6</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RIN_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[Student Mental Health_F00BA26720594598BE0D26EEAAB428E2]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>anxious_count_per_sem</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[anxious_count_per_sem]</local-name>
+            <parent-name>[Student Mental Health]</parent-name>
+            <remote-alias>anxious_count_per_sem</remote-alias>
+            <ordinal>7</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[Student Mental Health_F00BA26720594598BE0D26EEAAB428E2]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>worried_count_per_sem</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[worried_count_per_sem]</local-name>
+            <parent-name>[Student Mental Health]</parent-name>
+            <remote-alias>worried_count_per_sem</remote-alias>
+            <ordinal>8</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[Student Mental Health_F00BA26720594598BE0D26EEAAB428E2]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>acad_pressure_count_per_sem</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[acad_pressure_count_per_sem]</local-name>
+            <parent-name>[Student Mental Health]</parent-name>
+            <remote-alias>acad_pressure_count_per_sem</remote-alias>
+            <ordinal>9</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[Student Mental Health_F00BA26720594598BE0D26EEAAB428E2]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>irritated_count_per_sem</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[irritated_count_per_sem]</local-name>
+            <parent-name>[Student Mental Health]</parent-name>
+            <remote-alias>irritated_count_per_sem</remote-alias>
+            <ordinal>10</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[Student Mental Health_F00BA26720594598BE0D26EEAAB428E2]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>restless_count_per_sem</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[restless_count_per_sem]</local-name>
+            <parent-name>[Student Mental Health]</parent-name>
+            <remote-alias>restless_count_per_sem</remote-alias>
+            <ordinal>11</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[Student Mental Health_F00BA26720594598BE0D26EEAAB428E2]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>afraid_count_per_sem</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[afraid_count_per_sem]</local-name>
+            <parent-name>[Student Mental Health]</parent-name>
+            <remote-alias>afraid_count_per_sem</remote-alias>
+            <ordinal>12</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[Student Mental Health_F00BA26720594598BE0D26EEAAB428E2]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>AnxietyValue</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[AnxietyValue]</local-name>
+            <parent-name>[Student Mental Health]</parent-name>
+            <remote-alias>AnxietyValue</remote-alias>
+            <ordinal>13</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[Student Mental Health_F00BA26720594598BE0D26EEAAB428E2]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>AnxietyLabel</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[AnxietyLabel]</local-name>
+            <parent-name>[Student Mental Health]</parent-name>
+            <remote-alias>AnxietyLabel</remote-alias>
+            <ordinal>14</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RIN_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[Student Mental Health_F00BA26720594598BE0D26EEAAB428E2]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>upset_count_per_sem</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[upset_count_per_sem]</local-name>
+            <parent-name>[Student Mental Health]</parent-name>
+            <remote-alias>upset_count_per_sem</remote-alias>
+            <ordinal>15</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[Student Mental Health_F00BA26720594598BE0D26EEAAB428E2]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Stress Value</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Stress Value]</local-name>
+            <parent-name>[Student Mental Health]</parent-name>
+            <remote-alias>Stress Value</remote-alias>
+            <ordinal>16</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[Student Mental Health_F00BA26720594598BE0D26EEAAB428E2]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Stress Label</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Stress Label]</local-name>
+            <parent-name>[Student Mental Health]</parent-name>
+            <remote-alias>Stress Label</remote-alias>
+            <ordinal>17</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RIN_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[Student Mental Health_F00BA26720594598BE0D26EEAAB428E2]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>sleepless_count_per_sem</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[sleepless_count_per_sem]</local-name>
+            <parent-name>[Student Mental Health]</parent-name>
+            <remote-alias>sleepless_count_per_sem</remote-alias>
+            <ordinal>18</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[Student Mental Health_F00BA26720594598BE0D26EEAAB428E2]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>tired_count_per_sem</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[tired_count_per_sem]</local-name>
+            <parent-name>[Student Mental Health]</parent-name>
+            <remote-alias>tired_count_per_sem</remote-alias>
+            <ordinal>19</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[Student Mental Health_F00BA26720594598BE0D26EEAAB428E2]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>poorApetite_count_per_sem</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[poorApetite_count_per_sem]</local-name>
+            <parent-name>[Student Mental Health]</parent-name>
+            <remote-alias>poorApetite_count_per_sem</remote-alias>
+            <ordinal>20</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[Student Mental Health_F00BA26720594598BE0D26EEAAB428E2]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Depression Value</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Depression Value]</local-name>
+            <parent-name>[Student Mental Health]</parent-name>
+            <remote-alias>Depression Value</remote-alias>
+            <ordinal>21</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;I8&quot;</attribute>
+            </attributes>
+            <object-id>[Student Mental Health_F00BA26720594598BE0D26EEAAB428E2]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Depression Label</remote-name>
+            <remote-type>130</remote-type>
+            <local-name>[Depression Label]</local-name>
+            <parent-name>[Student Mental Health]</parent-name>
+            <remote-alias>Depression Label</remote-alias>
+            <ordinal>22</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <collation flag='1' name='LEN_RIN_S2' />
+            <attributes>
+              <attribute datatype='string' name='DebugRemoteType'>&quot;WSTR&quot;</attribute>
+            </attributes>
+            <object-id>[Student Mental Health_F00BA26720594598BE0D26EEAAB428E2]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column aggregation='None' caption='Anxiety Value (bin)' datatype='integer' name='[Anxiety Value (bin)]' role='dimension' type='ordinal'>
+        <calculation class='bin' decimals='0' formula='[AnxietyValue]' peg='0' size='2' />
+      </column>
+      <column caption='Anxiety Label' datatype='string' name='[AnxietyLabel]' role='dimension' type='nominal' />
+      <column caption='Anxiety Value' datatype='integer' name='[AnxietyValue]' role='measure' type='quantitative' />
+      <column caption='Cgpa' datatype='string' name='[CGPA]' role='dimension' type='nominal' />
+      <column datatype='integer' name='[Depression Value]' role='measure' type='quantitative' />
+      <column datatype='string' name='[Stress Label]' role='dimension' type='nominal' />
+      <column aggregation='None' caption='Stress Value (bin)' datatype='integer' name='[Stress Value (bin)]' role='dimension' type='ordinal'>
+        <calculation class='bin' decimals='0' formula='[Stress Value]' peg='0' size='1' />
+      </column>
+      <column datatype='integer' name='[Stress Value]' role='measure' type='quantitative' />
+      <column caption='Student Mental Health By Ashfaaq Feroz Muhammad' datatype='table' name='[__tableau_internal_object_id__].[Student Mental Health_F00BA26720594598BE0D26EEAAB428E2]' role='measure' type='quantitative' />
+      <column caption='Acad Pressure Count Per Sem' datatype='integer' name='[acad_pressure_count_per_sem]' role='measure' type='quantitative' />
+      <column caption='Afraid Count Per Sem' datatype='integer' name='[afraid_count_per_sem]' role='measure' type='quantitative' />
+      <column caption='Anxious Count Per Sem' datatype='integer' name='[anxious_count_per_sem]' role='measure' type='quantitative' />
+      <column caption='Irritated Count Per Sem' datatype='integer' name='[irritated_count_per_sem]' role='measure' type='quantitative' />
+      <column caption='poorApetite count per sem' datatype='integer' name='[poorApetite_count_per_sem]' role='measure' type='quantitative' />
+      <column caption='Restless Count Per Sem' datatype='integer' name='[restless_count_per_sem]' role='measure' type='quantitative' />
+      <column caption='Scholarship' datatype='string' name='[scholarship]' role='dimension' type='nominal' />
+      <column caption='Sleepless Count Per Sem' datatype='integer' name='[sleepless_count_per_sem]' role='measure' type='quantitative' />
+      <column caption='Tired Count Per Sem' datatype='integer' name='[tired_count_per_sem]' role='measure' type='quantitative' />
+      <column caption='Upset Count Per Sem' datatype='integer' name='[upset_count_per_sem]' role='measure' type='quantitative' />
+      <column caption='Worried Count Per Sem' datatype='integer' name='[worried_count_per_sem]' role='measure' type='quantitative' />
+      <column-instance column='[__tableau_internal_object_id__].[Student Mental Health_F00BA26720594598BE0D26EEAAB428E2]' derivation='Count' name='[__tableau_internal_object_id__].[cnt:Student Mental Health_F00BA26720594598BE0D26EEAAB428E2:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[Depression Value]' derivation='Avg' name='[avg:Depression Value:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[Stress Value]' derivation='Avg' name='[avg:Stress Value:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[Depression Value]' derivation='None' name='[none:Depression Value:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[Stress Label]' derivation='None' name='[none:Stress Label:nk]' pivot='key' type='nominal' />
+      <column-instance column='[Stress Value]' derivation='None' name='[none:Stress Value:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[AnxietyValue]' derivation='Sum' name='[sum:AnxietyValue:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[Depression Value]' derivation='Sum' name='[sum:Depression Value:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[Stress Value]' derivation='Sum' name='[sum:Stress Value:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[acad_pressure_count_per_sem]' derivation='Sum' name='[sum:acad_pressure_count_per_sem:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[afraid_count_per_sem]' derivation='Sum' name='[sum:afraid_count_per_sem:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[anxious_count_per_sem]' derivation='Sum' name='[sum:anxious_count_per_sem:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[irritated_count_per_sem]' derivation='Sum' name='[sum:irritated_count_per_sem:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[poorApetite_count_per_sem]' derivation='Sum' name='[sum:poorApetite_count_per_sem:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[restless_count_per_sem]' derivation='Sum' name='[sum:restless_count_per_sem:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[sleepless_count_per_sem]' derivation='Sum' name='[sum:sleepless_count_per_sem:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[tired_count_per_sem]' derivation='Sum' name='[sum:tired_count_per_sem:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[upset_count_per_sem]' derivation='Sum' name='[sum:upset_count_per_sem:qk]' pivot='key' type='quantitative' />
+      <column-instance column='[worried_count_per_sem]' derivation='Sum' name='[sum:worried_count_per_sem:qk]' pivot='key' type='quantitative' />
+      <extract _.fcp.VConnDownstreamExtractsWithWarnings.true...user-specific='false' count='-1' enabled='true' object-id='' units='records'>
+        <connection access_mode='readonly' author-locale='en_US' class='hyper' dbname='/var/folders/fz/qvktqwws7pv9rc523qw8vx3h0000gn/T/tableau-temp/#TableauTemp_0np6p4m0lbjkmj1c4w36j05p4ycn.hyper' default-settings='hyper' schema='Extract' sslmode='' tablename='Extract' update-time='06/17/2025 02:11:30 PM' username='tableau_internal_user'>
+          <relation name='Extract' table='[Extract].[Extract]' type='table' />
+          <metadata-records>
+            <metadata-record class='column'>
+              <remote-name>Age</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Age]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Age</remote-alias>
+              <ordinal>0</ordinal>
+              <family>Student Mental Health</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>5</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='1' name='LEN_RIN_S2' />
+              <object-id>[Student Mental Health_F00BA26720594598BE0D26EEAAB428E2]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Gender</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Gender]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Gender</remote-alias>
+              <ordinal>1</ordinal>
+              <family>Student Mental Health</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>3</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='1' name='LEN_RIN_S2' />
+              <object-id>[Student Mental Health_F00BA26720594598BE0D26EEAAB428E2]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>University</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[University]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>University</remote-alias>
+              <ordinal>2</ordinal>
+              <family>Student Mental Health</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>15</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='1' name='LEN_RIN_S2' />
+              <object-id>[Student Mental Health_F00BA26720594598BE0D26EEAAB428E2]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Department</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Department]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Department</remote-alias>
+              <ordinal>3</ordinal>
+              <family>Student Mental Health</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>10</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='1' name='LEN_RIN_S2' />
+              <object-id>[Student Mental Health_F00BA26720594598BE0D26EEAAB428E2]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Year</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Year]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Year</remote-alias>
+              <ordinal>4</ordinal>
+              <family>Student Mental Health</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>5</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='1' name='LEN_RIN_S2' />
+              <object-id>[Student Mental Health_F00BA26720594598BE0D26EEAAB428E2]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>CGPA</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[CGPA]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>CGPA</remote-alias>
+              <ordinal>5</ordinal>
+              <family>Student Mental Health</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>6</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='1' name='LEN_RIN_S2' />
+              <object-id>[Student Mental Health_F00BA26720594598BE0D26EEAAB428E2]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>scholarship</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[scholarship]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>scholarship</remote-alias>
+              <ordinal>6</ordinal>
+              <family>Student Mental Health</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>2</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='1' name='LEN_RIN_S2' />
+              <object-id>[Student Mental Health_F00BA26720594598BE0D26EEAAB428E2]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>anxious_count_per_sem</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[anxious_count_per_sem]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>anxious_count_per_sem</remote-alias>
+              <ordinal>7</ordinal>
+              <family>Student Mental Health</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>4</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Student Mental Health_F00BA26720594598BE0D26EEAAB428E2]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>worried_count_per_sem</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[worried_count_per_sem]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>worried_count_per_sem</remote-alias>
+              <ordinal>8</ordinal>
+              <family>Student Mental Health</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>4</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Student Mental Health_F00BA26720594598BE0D26EEAAB428E2]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>acad_pressure_count_per_sem</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[acad_pressure_count_per_sem]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>acad_pressure_count_per_sem</remote-alias>
+              <ordinal>9</ordinal>
+              <family>Student Mental Health</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>4</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Student Mental Health_F00BA26720594598BE0D26EEAAB428E2]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>irritated_count_per_sem</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[irritated_count_per_sem]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>irritated_count_per_sem</remote-alias>
+              <ordinal>10</ordinal>
+              <family>Student Mental Health</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>4</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Student Mental Health_F00BA26720594598BE0D26EEAAB428E2]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>restless_count_per_sem</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[restless_count_per_sem]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>restless_count_per_sem</remote-alias>
+              <ordinal>11</ordinal>
+              <family>Student Mental Health</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>4</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Student Mental Health_F00BA26720594598BE0D26EEAAB428E2]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>afraid_count_per_sem</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[afraid_count_per_sem]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>afraid_count_per_sem</remote-alias>
+              <ordinal>12</ordinal>
+              <family>Student Mental Health</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>4</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Student Mental Health_F00BA26720594598BE0D26EEAAB428E2]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>AnxietyValue</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[AnxietyValue]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>AnxietyValue</remote-alias>
+              <ordinal>13</ordinal>
+              <family>Student Mental Health</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>22</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Student Mental Health_F00BA26720594598BE0D26EEAAB428E2]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>AnxietyLabel</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[AnxietyLabel]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>AnxietyLabel</remote-alias>
+              <ordinal>14</ordinal>
+              <family>Student Mental Health</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>4</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='1' name='LEN_RIN_S2' />
+              <object-id>[Student Mental Health_F00BA26720594598BE0D26EEAAB428E2]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>upset_count_per_sem</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[upset_count_per_sem]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>upset_count_per_sem</remote-alias>
+              <ordinal>15</ordinal>
+              <family>Student Mental Health</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>5</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Student Mental Health_F00BA26720594598BE0D26EEAAB428E2]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Stress Value</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[Stress Value]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Stress Value</remote-alias>
+              <ordinal>16</ordinal>
+              <family>Student Mental Health</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>39</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Student Mental Health_F00BA26720594598BE0D26EEAAB428E2]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Stress Label</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Stress Label]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Stress Label</remote-alias>
+              <ordinal>17</ordinal>
+              <family>Student Mental Health</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>3</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='1' name='LEN_RIN_S2' />
+              <object-id>[Student Mental Health_F00BA26720594598BE0D26EEAAB428E2]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>sleepless_count_per_sem</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[sleepless_count_per_sem]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>sleepless_count_per_sem</remote-alias>
+              <ordinal>18</ordinal>
+              <family>Student Mental Health</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>4</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Student Mental Health_F00BA26720594598BE0D26EEAAB428E2]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>tired_count_per_sem</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[tired_count_per_sem]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>tired_count_per_sem</remote-alias>
+              <ordinal>19</ordinal>
+              <family>Student Mental Health</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>4</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Student Mental Health_F00BA26720594598BE0D26EEAAB428E2]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>poorApetite_count_per_sem</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[poorApetite_count_per_sem]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>poorApetite_count_per_sem</remote-alias>
+              <ordinal>20</ordinal>
+              <family>Student Mental Health</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>4</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Student Mental Health_F00BA26720594598BE0D26EEAAB428E2]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Depression Value</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[Depression Value]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Depression Value</remote-alias>
+              <ordinal>21</ordinal>
+              <family>Student Mental Health</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>28</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Student Mental Health_F00BA26720594598BE0D26EEAAB428E2]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Depression Label</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Depression Label]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Depression Label</remote-alias>
+              <ordinal>22</ordinal>
+              <family>Student Mental Health</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>6</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='1' name='LEN_RIN_S2' />
+              <object-id>[Student Mental Health_F00BA26720594598BE0D26EEAAB428E2]</object-id>
+            </metadata-record>
+          </metadata-records>
+        </connection>
+      </extract>
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <style>
+        <style-rule element='mark'>
+          <encoding attr='color' field='[:Measure Names]' type='palette'>
+            <map to='#499894'>
+              <bucket>&quot;[federated.1vx2d4b1dcu08e1e0jt8k15k5yte].[sum:restless_count_per_sem:qk]&quot;</bucket>
+            </map>
+            <map to='#4e79a7'>
+              <bucket>&quot;[federated.1vx2d4b1dcu08e1e0jt8k15k5yte].[avg:Stress Value:qk]&quot;</bucket>
+            </map>
+            <map to='#59a14f'>
+              <bucket>&quot;[federated.1vx2d4b1dcu08e1e0jt8k15k5yte].[sum:AnxietyValue:qk]&quot;</bucket>
+            </map>
+            <map to='#79706e'>
+              <bucket>&quot;[federated.1vx2d4b1dcu08e1e0jt8k15k5yte].[sum:upset_count_per_sem:qk]&quot;</bucket>
+            </map>
+            <map to='#86bcb6'>
+              <bucket>&quot;[federated.1vx2d4b1dcu08e1e0jt8k15k5yte].[sum:sleepless_count_per_sem:qk]&quot;</bucket>
+            </map>
+            <map to='#8cd17d'>
+              <bucket>&quot;[federated.1vx2d4b1dcu08e1e0jt8k15k5yte].[sum:anxious_count_per_sem:qk]&quot;</bucket>
+            </map>
+            <map to='#a0cbe8'>
+              <bucket>&quot;[federated.1vx2d4b1dcu08e1e0jt8k15k5yte].[sum:acad_pressure_count_per_sem:qk]&quot;</bucket>
+            </map>
+            <map to='#b6992d'>
+              <bucket>&quot;[federated.1vx2d4b1dcu08e1e0jt8k15k5yte].[__tableau_internal_object_id__].[cnt:Student Mental Health_F00BA26720594598BE0D26EEAAB428E2:qk]&quot;</bucket>
+            </map>
+            <map to='#bab0ac'>
+              <bucket>&quot;[federated.1vx2d4b1dcu08e1e0jt8k15k5yte].[sum:worried_count_per_sem:qk]&quot;</bucket>
+            </map>
+            <map to='#d37295'>
+              <bucket>&quot;[federated.1vx2d4b1dcu08e1e0jt8k15k5yte].[sum:poorApetite_count_per_sem:qk]&quot;</bucket>
+            </map>
+            <map to='#e15759'>
+              <bucket>&quot;[federated.1vx2d4b1dcu08e1e0jt8k15k5yte].[none:Stress Value:qk]&quot;</bucket>
+            </map>
+            <map to='#e15759'>
+              <bucket>&quot;[federated.1vx2d4b1dcu08e1e0jt8k15k5yte].[sum:Stress Value:qk]&quot;</bucket>
+            </map>
+            <map to='#f1ce63'>
+              <bucket>&quot;[federated.1vx2d4b1dcu08e1e0jt8k15k5yte].[sum:irritated_count_per_sem:qk]&quot;</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>&quot;[federated.1vx2d4b1dcu08e1e0jt8k15k5yte].[avg:Depression Value:qk]&quot;</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>&quot;[federated.1vx2d4b1dcu08e1e0jt8k15k5yte].[none:Depression Value:qk]&quot;</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>&quot;[federated.1vx2d4b1dcu08e1e0jt8k15k5yte].[sum:Depression Value:qk]&quot;</bucket>
+            </map>
+            <map to='#ff9d9a'>
+              <bucket>&quot;[federated.1vx2d4b1dcu08e1e0jt8k15k5yte].[sum:tired_count_per_sem:qk]&quot;</bucket>
+            </map>
+            <map to='#ffbe7d'>
+              <bucket>&quot;[federated.1vx2d4b1dcu08e1e0jt8k15k5yte].[sum:afraid_count_per_sem:qk]&quot;</bucket>
+            </map>
+          </encoding>
+          <encoding attr='color' field='[none:Stress Label:nk]' type='palette'>
+            <map to='#4e79a7'>
+              <bucket>&quot;High Perceived Stress&quot;</bucket>
+            </map>
+            <map to='#e15759'>
+              <bucket>&quot;Moderate Stress&quot;</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>&quot;Low Stress&quot;</bucket>
+            </map>
+          </encoding>
+        </style-rule>
+      </style>
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;India&quot;' />
+      </semantic-values>
+      <object-graph>
+        <objects>
+          <object caption='Student Mental Health By Ashfaaq Feroz Muhammad' id='Student Mental Health_F00BA26720594598BE0D26EEAAB428E2'>
+            <properties context=''>
+              <relation connection='excel-direct.12po2l201vfmfi13fe1gv0xz8e9i' name='Student Mental Health' table='[&apos;Student Mental Health$&apos;]' type='table'>
+                <columns gridOrigin='A1:W1978:no:A1:W1978:0' header='yes' outcome='6'>
+                  <column datatype='string' name='Age' ordinal='0' />
+                  <column datatype='string' name='Gender' ordinal='1' />
+                  <column datatype='string' name='University' ordinal='2' />
+                  <column datatype='string' name='Department' ordinal='3' />
+                  <column datatype='string' name='Year' ordinal='4' />
+                  <column datatype='string' name='CGPA' ordinal='5' />
+                  <column datatype='string' name='scholarship' ordinal='6' />
+                  <column datatype='integer' name='anxious_count_per_sem' ordinal='7' />
+                  <column datatype='integer' name='worried_count_per_sem' ordinal='8' />
+                  <column datatype='integer' name='acad_pressure_count_per_sem' ordinal='9' />
+                  <column datatype='integer' name='irritated_count_per_sem' ordinal='10' />
+                  <column datatype='integer' name='restless_count_per_sem' ordinal='11' />
+                  <column datatype='integer' name='afraid_count_per_sem' ordinal='12' />
+                  <column datatype='integer' name='AnxietyValue' ordinal='13' />
+                  <column datatype='string' name='AnxietyLabel' ordinal='14' />
+                  <column datatype='integer' name='upset_count_per_sem' ordinal='15' />
+                  <column datatype='integer' name='Stress Value' ordinal='16' />
+                  <column datatype='string' name='Stress Label' ordinal='17' />
+                  <column datatype='integer' name='sleepless_count_per_sem' ordinal='18' />
+                  <column datatype='integer' name='tired_count_per_sem' ordinal='19' />
+                  <column datatype='integer' name='poorApetite_count_per_sem' ordinal='20' />
+                  <column datatype='integer' name='Depression Value' ordinal='21' />
+                  <column datatype='string' name='Depression Label' ordinal='22' />
+                </columns>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='Extract' table='[Extract].[Extract]' type='table' />
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+  </datasources>
+  <worksheets>
+    <worksheet name='Task (1)'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Student Mental Health (Tableau Assignment on Mental Health Data Analysis)' name='federated.1vx2d4b1dcu08e1e0jt8k15k5yte' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1vx2d4b1dcu08e1e0jt8k15k5yte'>
+            <column datatype='string' name='[Age]' role='dimension' type='nominal' />
+            <column datatype='string' name='[Gender]' role='dimension' type='nominal' />
+            <column-instance column='[Age]' derivation='Count' name='[cnt:Age:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Age]' derivation='None' name='[none:Age:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Gender]' derivation='None' name='[none:Gender:nk]' pivot='key' type='nominal' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Bar' />
+            <encodings>
+              <color column='[federated.1vx2d4b1dcu08e1e0jt8k15k5yte].[none:Gender:nk]' />
+            </encodings>
+          </pane>
+        </panes>
+        <rows>[federated.1vx2d4b1dcu08e1e0jt8k15k5yte].[cnt:Age:qk]</rows>
+        <cols>[federated.1vx2d4b1dcu08e1e0jt8k15k5yte].[none:Age:nk]</cols>
+      </table>
+      <simple-id uuid='{5E2F3718-404F-439E-BE8D-DCEC8AF5D990}' />
+    </worksheet>
+    <worksheet name='Task (10)'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Student Mental Health (Tableau Assignment on Mental Health Data Analysis)' name='federated.1vx2d4b1dcu08e1e0jt8k15k5yte' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1vx2d4b1dcu08e1e0jt8k15k5yte'>
+            <column datatype='integer' name='[Depression Value]' role='measure' type='quantitative' />
+            <column datatype='string' name='[Gender]' role='dimension' type='nominal' />
+            <column datatype='integer' name='[Stress Value]' role='measure' type='quantitative' />
+            <column datatype='string' name='[Year]' role='dimension' type='nominal' />
+            <column-instance column='[Depression Value]' derivation='None' name='[none:Depression Value:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Gender]' derivation='None' name='[none:Gender:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Stress Value]' derivation='None' name='[none:Stress Value:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Year]' derivation='None' name='[none:Year:nk]' pivot='key' type='nominal' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Circle' />
+            <encodings>
+              <color column='[federated.1vx2d4b1dcu08e1e0jt8k15k5yte].[none:Gender:nk]' />
+              <lod column='[federated.1vx2d4b1dcu08e1e0jt8k15k5yte].[none:Year:nk]' />
+              <lod column='[federated.1vx2d4b1dcu08e1e0jt8k15k5yte].[none:Gender:nk]' />
+            </encodings>
+            <trendline enable-confidence-bands='false' enable-instant-analytics='true' enabled='true' exclude-color='false' exclude-intercept='false' fit='linear' />
+          </pane>
+        </panes>
+        <rows>[federated.1vx2d4b1dcu08e1e0jt8k15k5yte].[none:Depression Value:qk]</rows>
+        <cols>[federated.1vx2d4b1dcu08e1e0jt8k15k5yte].[none:Stress Value:qk]</cols>
+      </table>
+      <simple-id uuid='{34F95B30-E022-4682-AC6C-4494474B7E83}' />
+    </worksheet>
+    <worksheet name='Task (11)'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Student Mental Health (Tableau Assignment on Mental Health Data Analysis)' name='federated.1vx2d4b1dcu08e1e0jt8k15k5yte' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1vx2d4b1dcu08e1e0jt8k15k5yte'>
+            <column datatype='string' name='[Stress Label]' role='dimension' type='nominal' />
+            <column-instance column='[Stress Label]' derivation='Count' name='[cnt:Stress Label:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Stress Label]' derivation='None' name='[none:Stress Label:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Stress Label]' derivation='Count' name='[pcto:cnt:Stress Label:qk]' pivot='key' type='quantitative'>
+              <table-calc ordering-type='Rows' type='PctTotal' />
+            </column-instance>
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Pie' />
+            <encodings>
+              <color column='[federated.1vx2d4b1dcu08e1e0jt8k15k5yte].[none:Stress Label:nk]' />
+              <wedge-size column='[federated.1vx2d4b1dcu08e1e0jt8k15k5yte].[cnt:Stress Label:qk]' />
+              <text column='[federated.1vx2d4b1dcu08e1e0jt8k15k5yte].[none:Stress Label:nk]' />
+              <text column='[federated.1vx2d4b1dcu08e1e0jt8k15k5yte].[pcto:cnt:Stress Label:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{267A2AE3-D9DA-4EFF-B836-837EAD0D8E10}' />
+    </worksheet>
+    <worksheet name='Task (2)'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Student Mental Health (Tableau Assignment on Mental Health Data Analysis)' name='federated.1vx2d4b1dcu08e1e0jt8k15k5yte' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1vx2d4b1dcu08e1e0jt8k15k5yte'>
+            <column datatype='string' name='[Gender]' role='dimension' type='nominal' />
+            <column datatype='string' name='[University]' role='dimension' type='nominal' />
+            <column-instance column='[University]' derivation='Count' name='[cnt:University:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Gender]' derivation='None' name='[none:Gender:nk]' pivot='key' type='nominal' />
+            <column-instance column='[University]' derivation='None' name='[none:University:nk]' pivot='key' type='nominal' />
+          </datasource-dependencies>
+          <shelf-sorts>
+            <shelf-sort-v2 dimension-to-sort='[federated.1vx2d4b1dcu08e1e0jt8k15k5yte].[none:University:nk]' direction='DESC' is-on-innermost-dimension='true' measure-to-sort-by='[federated.1vx2d4b1dcu08e1e0jt8k15k5yte].[cnt:University:qk]' shelf='rows' />
+          </shelf-sorts>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.1vx2d4b1dcu08e1e0jt8k15k5yte].[none:Gender:nk]' />
+            </encodings>
+          </pane>
+        </panes>
+        <rows>[federated.1vx2d4b1dcu08e1e0jt8k15k5yte].[none:University:nk]</rows>
+        <cols>[federated.1vx2d4b1dcu08e1e0jt8k15k5yte].[cnt:University:qk]</cols>
+      </table>
+      <simple-id uuid='{91A9914C-A92A-456E-BB5C-168F495FB071}' />
+    </worksheet>
+    <worksheet name='Task (3)'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Student Mental Health (Tableau Assignment on Mental Health Data Analysis)' name='federated.1vx2d4b1dcu08e1e0jt8k15k5yte' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1vx2d4b1dcu08e1e0jt8k15k5yte'>
+            <column aggregation='None' caption='Anxiety Value (bin)' datatype='integer' name='[Anxiety Value (bin)]' role='dimension' type='ordinal'>
+              <calculation class='bin' decimals='0' formula='[AnxietyValue]' peg='0' size='2' />
+            </column>
+            <column caption='Anxiety Label' datatype='string' name='[AnxietyLabel]' role='dimension' type='nominal' />
+            <column caption='Anxiety Value' datatype='integer' name='[AnxietyValue]' role='measure' type='quantitative' />
+            <column-instance column='[AnxietyValue]' derivation='Count' name='[cnt:AnxietyValue:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Anxiety Value (bin)]' derivation='None' name='[none:Anxiety Value (bin):ok]' pivot='key' type='ordinal' />
+            <column-instance column='[AnxietyLabel]' derivation='None' name='[none:AnxietyLabel:nk]' pivot='key' type='nominal' />
+          </datasource-dependencies>
+          <shelf-sorts>
+            <shelf-sort-v2 dimension-to-sort='[federated.1vx2d4b1dcu08e1e0jt8k15k5yte].[none:Anxiety Value (bin):ok]' direction='ASC' is-on-innermost-dimension='true' measure-to-sort-by='[federated.1vx2d4b1dcu08e1e0jt8k15k5yte].[cnt:AnxietyValue:qk]' shelf='rows' />
+          </shelf-sorts>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Bar' />
+            <encodings>
+              <color column='[federated.1vx2d4b1dcu08e1e0jt8k15k5yte].[none:AnxietyLabel:nk]' />
+            </encodings>
+          </pane>
+        </panes>
+        <rows>[federated.1vx2d4b1dcu08e1e0jt8k15k5yte].[none:Anxiety Value (bin):ok]</rows>
+        <cols>[federated.1vx2d4b1dcu08e1e0jt8k15k5yte].[cnt:AnxietyValue:qk]</cols>
+        <show-full-range>
+          <column>[federated.1vx2d4b1dcu08e1e0jt8k15k5yte].[Anxiety Value (bin)]</column>
+        </show-full-range>
+      </table>
+      <simple-id uuid='{40C7ACEA-D8A6-4F99-9428-49FA311B67E7}' />
+    </worksheet>
+    <worksheet name='Task (4)'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Student Mental Health (Tableau Assignment on Mental Health Data Analysis)' name='federated.1vx2d4b1dcu08e1e0jt8k15k5yte' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1vx2d4b1dcu08e1e0jt8k15k5yte'>
+            <column datatype='string' name='[Stress Label]' role='dimension' type='nominal' />
+            <column aggregation='None' caption='Stress Value (bin)' datatype='integer' name='[Stress Value (bin)]' role='dimension' type='ordinal'>
+              <calculation class='bin' decimals='0' formula='[Stress Value]' peg='0' size='1' />
+            </column>
+            <column datatype='integer' name='[Stress Value]' role='measure' type='quantitative' />
+            <column-instance column='[Stress Value]' derivation='Count' name='[cnt:Stress Value:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Stress Label]' derivation='None' name='[none:Stress Label:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Stress Value (bin)]' derivation='None' name='[none:Stress Value (bin):ok]' pivot='key' type='ordinal' />
+            <column-instance column='[Stress Value]' derivation='Sum' name='[sum:Stress Value:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Bar' />
+            <encodings>
+              <color column='[federated.1vx2d4b1dcu08e1e0jt8k15k5yte].[none:Stress Label:nk]' />
+              <tooltip column='[federated.1vx2d4b1dcu08e1e0jt8k15k5yte].[sum:Stress Value:qk]' />
+            </encodings>
+          </pane>
+        </panes>
+        <rows>[federated.1vx2d4b1dcu08e1e0jt8k15k5yte].[cnt:Stress Value:qk]</rows>
+        <cols>[federated.1vx2d4b1dcu08e1e0jt8k15k5yte].[none:Stress Value (bin):ok]</cols>
+        <show-full-range>
+          <column>[federated.1vx2d4b1dcu08e1e0jt8k15k5yte].[Stress Value (bin)]</column>
+        </show-full-range>
+      </table>
+      <simple-id uuid='{E14945B0-2DFF-4831-9AAF-814F5CF73392}' />
+    </worksheet>
+    <worksheet name='Task (5)'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Student Mental Health (Tableau Assignment on Mental Health Data Analysis)' name='federated.1vx2d4b1dcu08e1e0jt8k15k5yte' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1vx2d4b1dcu08e1e0jt8k15k5yte'>
+            <column datatype='integer' name='[Depression Value]' role='measure' type='quantitative' />
+            <column datatype='string' name='[Gender]' role='dimension' type='nominal' />
+            <column datatype='integer' name='[Stress Value]' role='measure' type='quantitative' />
+            <column datatype='string' name='[Year]' role='dimension' type='nominal' />
+            <column-instance column='[Depression Value]' derivation='Avg' name='[avg:Depression Value:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Stress Value]' derivation='Avg' name='[avg:Stress Value:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Gender]' derivation='None' name='[none:Gender:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Year]' derivation='None' name='[none:Year:nk]' pivot='key' type='nominal' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='cell'>
+            <format attr='width' value='147' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane id='4' selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <text column='[federated.1vx2d4b1dcu08e1e0jt8k15k5yte].[avg:Stress Value:qk]' />
+              <text column='[federated.1vx2d4b1dcu08e1e0jt8k15k5yte].[avg:Depression Value:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='mark-labels-show' value='true' />
+              </style-rule>
+              <style-rule element='pane'>
+                <format attr='minwidth' value='-1' />
+                <format attr='maxwidth' value='-1' />
+                <format attr='minwidth' value='-1' />
+                <format attr='maxwidth' value='-1' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>([federated.1vx2d4b1dcu08e1e0jt8k15k5yte].[none:Gender:nk] / [federated.1vx2d4b1dcu08e1e0jt8k15k5yte].[none:Year:nk])</rows>
+        <cols />
+      </table>
+      <simple-id uuid='{D334A9BA-A960-480F-B661-5BE551EBEC2A}' />
+    </worksheet>
+    <worksheet name='Task (6)'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Student Mental Health (Tableau Assignment on Mental Health Data Analysis)' name='federated.1vx2d4b1dcu08e1e0jt8k15k5yte' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1vx2d4b1dcu08e1e0jt8k15k5yte'>
+            <column caption='Anxiety Label' datatype='string' name='[AnxietyLabel]' role='dimension' type='nominal' />
+            <column caption='Anxiety Value' datatype='integer' name='[AnxietyValue]' role='measure' type='quantitative' />
+            <column datatype='string' name='[Depression Label]' role='dimension' type='nominal' />
+            <column datatype='integer' name='[Depression Value]' role='measure' type='quantitative' />
+            <column datatype='string' name='[Gender]' role='dimension' type='nominal' />
+            <column datatype='string' name='[University]' role='dimension' type='nominal' />
+            <column-instance column='[AnxietyLabel]' derivation='Attribute' name='[attr:AnxietyLabel:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Depression Label]' derivation='Attribute' name='[attr:Depression Label:nk]' pivot='key' type='nominal' />
+            <column-instance column='[AnxietyValue]' derivation='None' name='[none:AnxietyValue:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Depression Value]' derivation='None' name='[none:Depression Value:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Gender]' derivation='None' name='[none:Gender:nk]' pivot='key' type='nominal' />
+            <column-instance column='[University]' derivation='None' name='[none:University:nk]' pivot='key' type='nominal' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Circle' />
+            <encodings>
+              <color column='[federated.1vx2d4b1dcu08e1e0jt8k15k5yte].[none:Gender:nk]' />
+              <lod column='[federated.1vx2d4b1dcu08e1e0jt8k15k5yte].[none:University:nk]' />
+              <tooltip column='[federated.1vx2d4b1dcu08e1e0jt8k15k5yte].[attr:AnxietyLabel:nk]' />
+              <lod column='[federated.1vx2d4b1dcu08e1e0jt8k15k5yte].[attr:Depression Label:nk]' />
+            </encodings>
+          </pane>
+        </panes>
+        <rows>[federated.1vx2d4b1dcu08e1e0jt8k15k5yte].[none:Depression Value:qk]</rows>
+        <cols>[federated.1vx2d4b1dcu08e1e0jt8k15k5yte].[none:AnxietyValue:qk]</cols>
+      </table>
+      <simple-id uuid='{C3AD04C8-92F3-45B2-A74E-A863F38CFCB7}' />
+    </worksheet>
+    <worksheet name='Task (7)'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Student Mental Health (Tableau Assignment on Mental Health Data Analysis)' name='federated.1vx2d4b1dcu08e1e0jt8k15k5yte' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1vx2d4b1dcu08e1e0jt8k15k5yte'>
+            <column caption='Cgpa' datatype='string' name='[CGPA]' role='dimension' type='nominal' />
+            <column datatype='string' name='[Depression Label]' role='dimension' type='nominal' />
+            <column datatype='integer' name='[Depression Value]' role='measure' type='quantitative' />
+            <column datatype='string' name='[Gender]' role='dimension' type='nominal' />
+            <column datatype='integer' name='[Stress Value]' role='measure' type='quantitative' />
+            <column-instance column='[Depression Label]' derivation='Attribute' name='[attr:Depression Label:nk]' pivot='key' type='nominal' />
+            <column-instance column='[CGPA]' derivation='None' name='[none:CGPA:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Depression Value]' derivation='None' name='[none:Depression Value:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Gender]' derivation='None' name='[none:Gender:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Stress Value]' derivation='None' name='[none:Stress Value:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Circle' />
+            <encodings>
+              <color column='[federated.1vx2d4b1dcu08e1e0jt8k15k5yte].[none:Gender:nk]' />
+              <size column='[federated.1vx2d4b1dcu08e1e0jt8k15k5yte].[none:CGPA:nk]' />
+              <tooltip column='[federated.1vx2d4b1dcu08e1e0jt8k15k5yte].[attr:Depression Label:nk]' />
+            </encodings>
+          </pane>
+        </panes>
+        <rows>[federated.1vx2d4b1dcu08e1e0jt8k15k5yte].[none:Depression Value:qk]</rows>
+        <cols>[federated.1vx2d4b1dcu08e1e0jt8k15k5yte].[none:Stress Value:qk]</cols>
+      </table>
+      <simple-id uuid='{FF8CDE8C-4E76-4CE8-AA0C-79A2F0FCD030}' />
+    </worksheet>
+    <worksheet name='Task (8)'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Student Mental Health (Tableau Assignment on Mental Health Data Analysis)' name='federated.1vx2d4b1dcu08e1e0jt8k15k5yte' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1vx2d4b1dcu08e1e0jt8k15k5yte'>
+            <column datatype='string' name='[Department]' role='dimension' type='nominal' />
+            <column datatype='string' name='[Gender]' role='dimension' type='nominal' />
+            <column datatype='integer' name='[Stress Value]' role='measure' type='quantitative' />
+            <column-instance column='[Stress Value]' derivation='Avg' name='[avg:Stress Value:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Department]' derivation='None' name='[none:Department:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Gender]' derivation='None' name='[none:Gender:nk]' pivot='key' type='nominal' />
+          </datasource-dependencies>
+          <shelf-sorts>
+            <shelf-sort-v2 dimension-to-sort='[federated.1vx2d4b1dcu08e1e0jt8k15k5yte].[none:Department:nk]' direction='DESC' is-on-innermost-dimension='true' measure-to-sort-by='[federated.1vx2d4b1dcu08e1e0jt8k15k5yte].[avg:Stress Value:qk]' shelf='columns' />
+          </shelf-sorts>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Bar' />
+            <encodings>
+              <color column='[federated.1vx2d4b1dcu08e1e0jt8k15k5yte].[none:Gender:nk]' />
+            </encodings>
+          </pane>
+        </panes>
+        <rows>([federated.1vx2d4b1dcu08e1e0jt8k15k5yte].[none:Gender:nk] * [federated.1vx2d4b1dcu08e1e0jt8k15k5yte].[avg:Stress Value:qk])</rows>
+        <cols>[federated.1vx2d4b1dcu08e1e0jt8k15k5yte].[none:Department:nk]</cols>
+      </table>
+      <simple-id uuid='{73570B22-4988-4224-8399-1A5048FD4117}' />
+    </worksheet>
+    <worksheet name='Task (9)'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Student Mental Health (Tableau Assignment on Mental Health Data Analysis)' name='federated.1vx2d4b1dcu08e1e0jt8k15k5yte' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1vx2d4b1dcu08e1e0jt8k15k5yte'>
+            <column datatype='integer' name='[Depression Value]' role='measure' type='quantitative' />
+            <column datatype='integer' name='[Stress Value]' role='measure' type='quantitative' />
+            <column datatype='string' name='[Year]' role='dimension' type='nominal' />
+            <column-instance column='[Depression Value]' derivation='Avg' name='[avg:Depression Value:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Stress Value]' derivation='Avg' name='[avg:Stress Value:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Year]' derivation='None' name='[none:Year:nk]' pivot='key' type='nominal' />
+          </datasource-dependencies>
+          <shelf-sorts>
+            <shelf-sort-v2 dimension-to-sort='[federated.1vx2d4b1dcu08e1e0jt8k15k5yte].[none:Year:nk]' direction='ASC' is-on-innermost-dimension='true' measure-to-sort-by='[federated.1vx2d4b1dcu08e1e0jt8k15k5yte].[avg:Stress Value:qk]' shelf='columns' />
+          </shelf-sorts>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <encoding attr='space' class='0' field='[federated.1vx2d4b1dcu08e1e0jt8k15k5yte].[avg:Depression Value:qk]' field-type='quantitative' fold='true' scope='rows' type='space' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane id='3' selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Line' />
+            <encodings>
+              <color column='[federated.1vx2d4b1dcu08e1e0jt8k15k5yte].[:Measure Names]' />
+            </encodings>
+          </pane>
+          <pane id='4' selection-relaxation-option='selection-relaxation-allow' y-axis-name='[federated.1vx2d4b1dcu08e1e0jt8k15k5yte].[avg:Stress Value:qk]'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Line' />
+            <encodings>
+              <color column='[federated.1vx2d4b1dcu08e1e0jt8k15k5yte].[:Measure Names]' />
+            </encodings>
+          </pane>
+          <pane id='5' selection-relaxation-option='selection-relaxation-allow' y-axis-name='[federated.1vx2d4b1dcu08e1e0jt8k15k5yte].[avg:Depression Value:qk]'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Line' />
+            <encodings>
+              <color column='[federated.1vx2d4b1dcu08e1e0jt8k15k5yte].[:Measure Names]' />
+            </encodings>
+          </pane>
+        </panes>
+        <rows>([federated.1vx2d4b1dcu08e1e0jt8k15k5yte].[avg:Stress Value:qk] + [federated.1vx2d4b1dcu08e1e0jt8k15k5yte].[avg:Depression Value:qk])</rows>
+        <cols>[federated.1vx2d4b1dcu08e1e0jt8k15k5yte].[none:Year:nk]</cols>
+      </table>
+      <simple-id uuid='{E58CBDAD-E286-4276-92CD-1D8D926808C5}' />
+    </worksheet>
+  </worksheets>
+  <windows source-height='30'>
+    <window class='worksheet' maximized='true' name='Task (1)'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.1vx2d4b1dcu08e1e0jt8k15k5yte].[none:Gender:nk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{B7D0642B-036A-417B-A882-6B3F07BF932D}' />
+    </window>
+    <window class='worksheet' name='Task (2)'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.1vx2d4b1dcu08e1e0jt8k15k5yte].[none:Gender:nk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{1ED14D03-B738-4FF6-BC6E-C965492DF6FE}' />
+    </window>
+    <window class='worksheet' name='Task (3)'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.1vx2d4b1dcu08e1e0jt8k15k5yte].[none:AnxietyLabel:nk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+      </viewpoint>
+      <simple-id uuid='{8FCD8E22-DE0E-44F3-8AC9-BBEDA687E45D}' />
+    </window>
+    <window class='worksheet' name='Task (4)'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.1vx2d4b1dcu08e1e0jt8k15k5yte].[none:Stress Label:nk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{CEA0B393-89B2-4E0C-872D-D0BDFE37F407}' />
+    </window>
+    <window class='worksheet' name='Task (5)'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{368761E1-C769-4D98-943B-FBFE18B2EF61}' />
+    </window>
+    <window class='worksheet' name='Task (6)'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.1vx2d4b1dcu08e1e0jt8k15k5yte].[none:Gender:nk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{41A7CB46-B6B4-495C-8818-D6F76F67F1C8}' />
+    </window>
+    <window class='worksheet' name='Task (7)'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.1vx2d4b1dcu08e1e0jt8k15k5yte].[none:Gender:nk]' type='color' />
+            <card pane-specification-id='0' param='[federated.1vx2d4b1dcu08e1e0jt8k15k5yte].[none:CGPA:nk]' type='size' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{925B7CBD-F656-4333-BB27-4DAECDB4EC0F}' />
+    </window>
+    <window class='worksheet' name='Task (8)'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.1vx2d4b1dcu08e1e0jt8k15k5yte].[none:Gender:nk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{062A67EF-66A0-40CC-A5B5-4B284E4D81E0}' />
+    </window>
+    <window class='worksheet' name='Task (9)'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='35'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='4' param='[federated.1vx2d4b1dcu08e1e0jt8k15k5yte].[:Measure Names]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{A4771884-C301-4EFA-A27C-B80D81F947F1}' />
+    </window>
+    <window class='worksheet' name='Task (10)'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='31'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.1vx2d4b1dcu08e1e0jt8k15k5yte].[none:Gender:nk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{1A208BE9-687D-4835-B519-8F2F63CF8713}' />
+    </window>
+    <window class='worksheet' name='Task (11)' tab-color='#4f779a'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.1vx2d4b1dcu08e1e0jt8k15k5yte].[none:Stress Label:nk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='fit-width' />
+        <default-map-tool-selection tool='2' />
+      </viewpoint>
+      <simple-id uuid='{EF0B1DFB-ECAA-4A89-B8AE-CC9350FBD87F}' />
+    </window>
+  </windows>
+  <thumbnails>
+    <thumbnail height='192' name='Task (1)' width='192'>
+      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
+    </thumbnail>
+    <thumbnail height='164' name='Task (11)' width='192'>
+      iVBORw0KGgoAAAANSUhEUgAAAMAAAACkCAYAAADBuSFLAAAACXBIWXMAAA7DAAAOwwHHb6hk
+      AAABzElEQVR4nO3TMQEAIAzAMMC/5yFjRxMFfXpnZg5Eve0A2GQA0gxAmgFIMwBpBiDNAKQZ
+      gDQDkGYA0gxAmgFIMwBpBiDNAKQZgDQDkGYA0gxAmgFIMwBpBiDNAKQZgDQDkGYA0gxAmgFI
+      MwBpBiDNAKQZgDQDkGYA0gxAmgFIMwBpBiDNAKQZgDQDkGYA0gxAmgFIMwBpBiDNAKQZgDQD
+      kGYA0gxAmgFIMwBpBiDNAKQZgDQDkGYA0gxAmgFIMwBpBiDNAKQZgDQDkGYA0gxAmgFIMwBp
+      BiDNAKQZgDQDkGYA0gxAmgFIMwBpBiDNAKQZgDQDkGYA0gxAmgFIMwBpBiDNAKQZgDQDkGYA
+      0gxAmgFIMwBpBiDNAKQZgDQDkGYA0gxAmgFIMwBpBiDNAKQZgDQDkGYA0gxAmgFIMwBpBiDN
+      AKQZgDQDkGYA0gxAmgFIMwBpBiDNAKQZgDQDkGYA0gxAmgFIMwBpBiDNAKQZgDQDkGYA0gxA
+      mgFIMwBpBiDNAKQZgDQDkGYA0gxAmgFIMwBpBiDNAKQZgDQDkGYA0gxAmgFIMwBpBiDNAKQZ
+      gDQDkGYA0gxAmgFIMwBpBiDNAKQZgDQDkGYA0gxA2gfexgVEirsx8QAAAABJRU5ErkJggg==
+    </thumbnail>
+  </thumbnails>
+</workbook>
